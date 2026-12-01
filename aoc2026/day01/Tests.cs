@@ -40,14 +40,6 @@ public class Tests
         var output = Process(list);
         output.ShouldBe(186276);
     }
-    
-    [Test]
-    public async Task Part1Actual()
-    {
-        var list = await Utilities.ReadInputByDay("day01");
-        var output = Process(list);
-        output.ShouldBe(369234600);
-    }
 
     private static int Process(List<string> list, bool descending = true)
     {
@@ -62,6 +54,14 @@ public class Tests
         return output;
     }
 
+    [Test]
+    public async Task Part1Actual()
+    {
+        var list = await Utilities.ReadInputByDay("day01");
+        var output = Process(list);
+        output.ShouldBe(369234600);
+    }
+    
     [Test]
     public void Part2Example()
     {
